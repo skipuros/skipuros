@@ -1,16 +1,49 @@
-## Hi there 👋
+# Steve Kipuros
 
-<!--
-**skipuros/skipuros** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Senior Instructional Designer | AI Learning and Enablement | Learning Strategist
 
-Here are some ideas to get you started:
+I design learning systems that help people perform complex work with confidence. My work combines instructional design, workforce enablement, learning technology, and practical AI applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Expertise
+
+* AI enabled learning and workforce adoption
+* Instructional design and eLearning development
+* Technical, systems, and compliance training
+* Learning strategy and program design
+* Scenario based simulations and performance support
+* Accessibility and Section 508 compliance
+* Learning measurement and continuous improvement
+
+## Selected Work
+
+* Field Collections Onboarding and Performance Readiness
+* Business Tax Workshop On Demand
+* C100 NET Train the Trainer
+* Call Center Coaching Simulator
+* Technical and compliance training for aerospace environments
+
+## Tools and Platforms
+
+Articulate Storyline, Rise 360, Camtasia, Vyond, Adobe Creative Cloud, Captivate, HTML, CSS, JavaScript, GitHub, SCORM, xAPI, Docebo, Absorb LMS, Jira, SharePoint, and Google Workspace.
+
+## Industry Experience
+
+Government, aerospace, defense, financial services, banking, technology, healthcare, environmental services, and higher education.
+
+## Credentials
+
+* MBA, Babson College
+* Bachelor of Arts, Boston University, Summa Cum Laude
+* Six Sigma Green Belt
+* Federal Public Trust
+* United States Navy veteran
+
+## Connect
+
+Portfolio: [kipuros.com](https://kipuros.com)
+
+LinkedIn: [linkedin.com/in/steve-kipuros](https://www.linkedin.com/in/steve-kipuros)
+
+Email: [skipuros@gmail.com](mailto:skipuros@gmail.com)
+
+Phoenix, Arizona | Open to remote opportunities
