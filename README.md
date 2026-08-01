@@ -35,7 +35,7 @@ Government, aerospace, defense, financial services, banking, technology, healthc
 * MBA, Babson College
 * Bachelor of Arts, Boston University, Summa Cum Laude
 * Six Sigma Green Belt
-* Federal Public Trust
+* Federal Public Trust Eligible
 * United States Navy veteran
 
 ## Connect
