@@ -19,7 +19,7 @@ I design learning systems that help people perform complex work with confidence.
 * Field Collections Onboarding and Performance Readiness
 * Business Tax Workshop On Demand
 * C100 NET Train the Trainer
-* Call Center Coaching Simulator
+* Call Center Coaching Simulator: [Live demo](https://skipuros.github.io/call_center_coaching_simulator/) | [Source code](https://github.com/skipuros/call_center_coaching_simulator)
 * Technical and compliance training for aerospace environments
 
 ## Tools and Platforms
